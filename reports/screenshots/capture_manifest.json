@@ -1,0 +1,58 @@
+{
+  "status": "completed",
+  "timestamp_utc": "2026-12-10T06:50:38.458724+00:00",
+  "method": "Playwright with installed Chrome and actual Streamlit server",
+  "error": null,
+  "required_files": [
+    "01_main_interface.png",
+    "02_high_confidence_answer.png",
+    "03_typo_correction.png",
+    "04_ambiguous_clarification.png",
+    "05_unsupported_query_fallback.png",
+    "06_live_kb_addition.png",
+    "07_evaluation_dashboard.png"
+  ],
+  "captured": [
+    {
+      "file": "01_main_interface.png",
+      "sha256": "f8703f5cc36be4bef1540b691b8e8229e3c3966229cf2c99e3bbf0fa600f1e5f",
+      "bytes": 21422
+    },
+    {
+      "file": "02_high_confidence_answer.png",
+      "sha256": "00d87c42165ce8b652decc7e2706665b027e2f88c40750602f952cbf66bb631d",
+      "bytes": 33021
+    },
+    {
+      "file": "03_typo_correction.png",
+      "sha256": "f9128264048624f16f9826bae6a8ad9b54bd82b4cb83b4096d73e5af4448496a",
+      "bytes": 31664
+    },
+    {
+      "file": "04_ambiguous_clarification.png",
+      "sha256": "5e155e871c6e97770020a00a09ec181a8120fe55172638621cbbb6474dabd46b",
+      "bytes": 32380
+    },
+    {
+      "file": "05_unsupported_query_fallback.png",
+      "sha256": "d815e3f0da4c534d41abad0ef1b8d57e5b5cdc7636fe5c793cf2b3f678dfd306",
+      "bytes": 28518
+    },
+    {
+      "file": "07_evaluation_dashboard.png",
+      "sha256": "1f77cd52d4613c2799ba0335f582496ec32cb2cfd0fdb3a3603c185a12e9eb4b",
+      "bytes": 50348
+    },
+    {
+      "file": "06_live_kb_addition.png",
+      "sha256": "7b89842f60c4892eec0447f5a2c5698314bbe83bd18d8890438f58c1e35906c4",
+      "bytes": 25260
+    },
+    {
+      "file": "06b_new_faq_retrieval.png",
+      "sha256": "e4dfef855af9cf006b12d9ec3b349d17fa86e4b66edb5f2f4b2124e85ce7cb93",
+      "bytes": 31891
+    }
+  ],
+  "missing_required": []
+}

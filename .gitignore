@@ -1,0 +1,39 @@
+# Local environments and cached assets
+.venv/
+.venv*/
+venv/
+.nltk_data/
+models/
+.cache/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Runtime and OS artifacts
+.streamlit/
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# Generated submission archive and local secrets
+campusiq_submission.zip
+campusiq_submission.zip.sha256
+.env
+.env.*
+*.pem
+*.key
+
+# Preserve evaluation evidence; temporary KB backups are local only
+data/backups/
+
+# GitHub publishing: runtime assets are provisioned per branch; do not commit caches/intermediates/frames
+hwa-start.cmd
+config/settings.pre_calibration.yaml
+reports/_video_frames/
+reports/technical_report.html
+reports/technical_report.css

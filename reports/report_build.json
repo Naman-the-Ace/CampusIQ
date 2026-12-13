@@ -1,0 +1,90 @@
+{
+  "generated_at_utc": "2026-12-10T20:28:06Z",
+  "outputs": {
+    "markdown": {
+      "path": "reports\\technical_report.md",
+      "sha256": "61d7a299d60d722fe76b6ab34a430a377fe32d55f706d0af2acab66d34afe1ed",
+      "words": 4852
+    },
+    "pdf": {
+      "path": "reports\\technical_report.pdf",
+      "sha256": "0d945326d36f45353bcfe8a2e82a04237974de22f4830b9b87dd71b771f475ac",
+      "pages": 13
+    },
+    "readme": {
+      "path": "README.md",
+      "sha256": "380403b7a5fe0f83c3f21d7f5c3d8bb0159f0bb5554bbce22d3b93bfcbc7cee0"
+    },
+    "test_results": {
+      "path": "reports/test_results.json",
+      "sha256": "ddbf68aa9d8ef2ed85ebe34189ec3d7ceb387265bb6358165ff6ccc5c97f533d"
+    }
+  },
+  "report_sections": {
+    "01. Project Overview and Problem Statement": 358,
+    "02. Objectives and Scope": 368,
+    "03. Requirements and Design Constraints": 414,
+    "04. System Architecture and Component Responsibilities": 441,
+    "05. Knowledge Base Design and Data Governance": 408,
+    "06. Query Preprocessing and Text Normalization": 331,
+    "07. Conservative Typo Correction": 387,
+    "08. Retrieval Architecture and Hybrid Scoring": 343,
+    "09. Decision Engine and Confidence Handling": 258,
+    "10. Ambiguity Detection and Out-of-Scope Protection": 345,
+    "11. Evaluation Dataset and Methodology": 327,
+    "12. Final Evaluation Results": 191,
+    "13. Ablation Study and Error Analysis": 216,
+    "14. Limitations, Threats to Validity, and Future Work": 208,
+    "15. Conclusion and References": 220
+  },
+  "report_total_words": 4852,
+  "source_artifacts": {
+    "results_summary": "51675fddd5bfe94b304ebef7aaf562d824b4f5e85af5c889596e3cdc24c7fd0f",
+    "evaluation_results": "f34ade92717838037349f816fc1a1a12fefcd0356b7f5cba72b004b4cfdbbfb2",
+    "error_analysis": "f003c3d4d84a87bb1ec859c29e70800eadcee70a2c0bc58a0bc63bbc18c9c1a3",
+    "evaluation_config": "d6227b2b669715b739b4fa843fca42aa619dc43dc81645b9507356bce8e57dcc",
+    "calibration_summary": "e675ec39dc0ccb51872b08597a5be28cce943d9959d43ab33af5cf856c54deb0",
+    "latency": "081b28e63d3b3debf890b5617c98687ec5fc8cc22252300f7542f64d7c141679",
+    "dataset_audit": "ad1a2cf9d12923ede44f241967096fdecb52cbe2e8a90df7a8c8fda0767e1b17",
+    "dataset_manifest": "14219b6cf9d0fd67a23c9cd66b0f76a1106f109b399231b68721d5046104ec7d",
+    "knowledge_base": "7c9bae3da9f02279c742d7e6b23563b94566da158b15b9e45c592a0f69ef0c5f",
+    "pytest_xml": "018388715bdf3e397ff4809aa61c004d4799646e3b011c1b4026290c48681424",
+    "screenshot_manifest": "c6996d67fd7538a8aece097594d2a88de4ea4b5e37bb28a920b0393c9cc88ab5"
+  },
+  "pdf_generation": {
+    "method": "pandoc -> HTML -> chrome.exe --headless --print-to-pdf",
+    "pandoc": "pandoc.EXE",
+    "browser": "chrome.exe",
+    "html": "reports\\technical_report.html",
+    "verification": {
+      "opens": true,
+      "pages": 13,
+      "missing_sections": [],
+      "checks": {
+        "fictional_data_disclaimer": true,
+        "references": true,
+        "ai_disclosure": true,
+        "code_block": true
+      },
+      "status": "passed"
+    }
+  },
+  "environment": {
+    "python": "3.12.4",
+    "platform": "win32",
+    "packages": {
+      "torch": "2.6.0",
+      "sentence-transformers": "3.4.1",
+      "scikit-learn": "1.6.1",
+      "nltk": "3.9.1",
+      "rapidfuzz": "3.14.6",
+      "streamlit": "1.41.1",
+      "pandas": "2.2.3",
+      "numpy": "2.2.6",
+      "PyYAML": "6.0.2",
+      "matplotlib": "3.10.0",
+      "pypdf": "7.3.1",
+      "PyMuPDF": "not installed"
+    }
+  }
+}

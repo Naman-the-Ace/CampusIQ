@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ADM001",
+    "category": "Admissions",
+    "question": "How does undergraduate admission and counselling work at CampusIQ Demo College?",
+    "answer": "For this fictional demo, applicants register through https://admissions.campusiq.example, complete choice filling, and attend counselling during 10–20 April 2027. Seat allocation is based on demo merit and available choices.",
+    "alternate_questions": ["What are the steps in the UG admission counselling process?", "How do I participate in undergraduate seat counselling?"],
+    "keywords": ["undergraduate", "counselling", "choice filling", "seat allocation"],
+    "source": "CampusIQ Demo Handbook - Admissions",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ADM002",
+    "category": "Admissions",
+    "question": "What academic eligibility and entrance score are required for UG admission?",
+    "answer": "The fictional UG criteria are at least 60 percent in Class 12 and a JEE Main percentile of 85 or above. Both conditions are illustrative demonstration policy.",
+    "alternate_questions": ["What marks and JEE percentile do I need for a bachelor programme?", "Who is eligible to apply for undergraduate study?"],
+    "keywords": ["eligibility", "Class 12", "JEE Main", "entrance"],
+    "source": "CampusIQ Demo Handbook - Admissions",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ADM003",
+    "category": "Admissions",
+    "question": "Where can I apply through the online admission portal?",
+    "answer": "The fictional application portal is https://admissions.campusiq.example. Demo applications open on 10 January 2027; create an account, complete the form, upload documents, and save the submission receipt.",
+    "alternate_questions": ["How do I submit my college application online?", "Which website contains the admission application form?"],
+    "keywords": ["apply", "online portal", "application form", "submission"],
+    "source": "CampusIQ Demo Handbook - Admissions",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ADM004",
+    "category": "Admissions",
+    "question": "Which documents must accompany an undergraduate admission application?",
+    "answer": "The demo checklist is Class 12 marksheet, government photo ID, entrance scorecard, and two photographs. Upload clear copies and retain the originals for fictional verification.",
+    "alternate_questions": ["What paperwork is needed for UG admission?", "Which files should I upload with my admission form?"],
+    "keywords": ["admission documents", "marksheet", "photo ID", "scorecard"],
+    "source": "CampusIQ Demo Handbook - Admissions",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ADM005",
+    "category": "Admissions",
+    "question": "What is the admission application fee and how can I pay it?",
+    "answer": "The fictional application fee is INR 1,200. Applicants may pay by UPI, debit card, or net banking through the demo portal.",
+    "alternate_questions": ["How much does it cost to submit an admission form?", "Which payment methods are accepted for the application charge?"],
+    "keywords": ["application fee", "payment", "UPI", "net banking"],
+    "source": "CampusIQ Demo Handbook - Admissions",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ADM006",
+    "category": "Admissions",
+    "question": "Can diploma holders apply for lateral entry admission?",
+    "answer": "Fictional lateral entry requires a three-year diploma with at least 65 percent. Eligible diploma applicants must apply by 15 May 2027 for direct second-year consideration.",
+    "alternate_questions": ["What are the rules for direct second-year entry after a diploma?", "How does lateral admission work for diploma students?"],
+    "keywords": ["lateral entry", "diploma", "second year", "eligibility"],
+    "source": "CampusIQ Demo Handbook - Admissions",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ADM007",
+    "category": "Admissions",
+    "question": "Where do I check my admission application and seat-allotment status?",
+    "answer": "Sign in to https://admissions.campusiq.example and open the demo Application Status dashboard. It shows form receipt, verification, counselling round, and seat-allotment state.",
+    "alternate_questions": ["How can I track whether my seat has been allotted?", "Where is my admission form status displayed?"],
+    "keywords": ["application status", "seat allotment", "tracking", "admission dashboard"],
+    "source": "CampusIQ Demo Handbook - Admissions",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ADM008",
+    "category": "Admissions",
+    "question": "What are the undergraduate application deadline and counselling dates?",
+    "answer": "The fictional UG application deadline is 31 March 2027, and demo counselling is scheduled for 10–20 April 2027. Late submissions are not part of this demonstration policy.",
+    "alternate_questions": ["When does the UG admission form close?", "What is the last date to apply before undergraduate counselling?"],
+    "keywords": ["application deadline", "last date", "UG schedule", "counselling dates"],
+    "source": "CampusIQ Demo Handbook - Admissions",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ADM009",
+    "category": "Admissions",
+    "question": "How do I cancel an admission and request a fee refund?",
+    "answer": "Submit a fictional cancellation request through the admission portal by 30 April 2027. Requests meeting that demo deadline receive 80 percent of the academic fee after verification.",
+    "alternate_questions": ["What is the policy for withdrawing my admitted seat?", "Can I get money back after cancelling admission?"],
+    "keywords": ["admission cancellation", "withdrawal", "fee refund", "academic fee"],
+    "source": "CampusIQ Demo Handbook - Admissions",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ADM010",
+    "category": "Admissions",
+    "question": "How can I contact the admissions office?",
+    "answer": "For fictional demonstration support, email admissions@campusiq.example or call +91-00000-00001 during Monday–Friday, 09:00–16:00. These details are intentionally nonfunctional demo contacts.",
+    "alternate_questions": ["What is the admissions helpdesk email and telephone number?", "When is the undergraduate admission office available?"],
+    "keywords": ["admissions office", "email", "telephone", "office hours"],
+    "source": "CampusIQ Demo Handbook - Admissions",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ACD001",
+    "category": "Academics",
+    "question": "Which academic programmes are offered by the demo college?",
+    "answer": "The fictional catalogue offers B.Tech in Computer Science, Electronics, and Mechanical Engineering, plus M.Tech in Computer Science. Programme availability is illustrative only.",
+    "alternate_questions": ["What bachelor and master degrees can students study?", "Which engineering branches are available?"],
+    "keywords": ["programmes", "degrees", "B.Tech", "M.Tech"],
+    "source": "CampusIQ Demo Handbook - Academics",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ACD002",
+    "category": "Academics",
+    "question": "How are semesters and credits structured in the B.Tech programme?",
+    "answer": "The fictional B.Tech curriculum requires 160 credits across eight semesters. Demo courses combine lectures, laboratories, projects, and electives.",
+    "alternate_questions": ["How many credits and semesters does the undergraduate degree contain?", "What is the academic credit structure for B.Tech students?"],
+    "keywords": ["credit structure", "semesters", "curriculum", "B.Tech credits"],
+    "source": "CampusIQ Demo Handbook - Academics",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ACD003",
+    "category": "Academics",
+    "question": "What attendance is required and when can condonation be requested?",
+    "answer": "The demo college requires 75 percent attendance in each course. A fictional condonation request may cover up to 10 percent for documented medical or approved official reasons.",
+    "alternate_questions": ["What is the minimum class attendance policy?", "How much attendance shortage can be condoned?"],
+    "keywords": ["attendance", "condonation", "shortage", "medical leave"],
+    "source": "CampusIQ Demo Handbook - Academics",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ACD004",
+    "category": "Academics",
+    "question": "Where can I find the academic calendar and holiday list?",
+    "answer": "The fictional calendar and holiday list will be published on https://lms.campusiq.example on 15 January 2027. It contains demo instructional days, examination windows, and breaks.",
+    "alternate_questions": ["When is the semester calendar released?", "How do I view scheduled college holidays?"],
+    "keywords": ["academic calendar", "holidays", "semester schedule", "breaks"],
+    "source": "CampusIQ Demo Handbook - Academics",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ACD005",
+    "category": "Academics",
+    "question": "How do I contact my HoD or faculty adviser?",
+    "answer": "The fictional CSE HoD contact is hod.cse@campusiq.example; advising queries may also go to academics@campusiq.example. Demo appointments are available Monday–Friday, 09:00–16:00 through the department office.",
+    "alternate_questions": ["What is the department head's email address?", "How can I arrange a meeting with my faculty adviser?"],
+    "keywords": ["HoD", "faculty adviser", "department contact", "appointment"],
+    "source": "CampusIQ Demo Handbook - Academics",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ACD006",
+    "category": "Academics",
+    "question": "How do electives and minor specializations work?",
+    "answer": "Fictional students need CGPA 7.0 to register for a minor specialization. Demo elective baskets and minor requirements are listed on https://lms.campusiq.example before registration.",
+    "alternate_questions": ["Can I take a minor alongside my major degree?", "What are the rules for choosing elective courses?"],
+    "keywords": ["electives", "minor", "specialization", "course choice"],
+    "source": "CampusIQ Demo Handbook - Academics",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ACD007",
+    "category": "Academics",
+    "question": "How can I obtain gradesheets and official academic transcripts?",
+    "answer": "Request fictional transcripts through the academic records desk at academics@campusiq.example. The demo charge is INR 300 and processing takes five working days; semester gradesheets remain available through the student portal.",
+    "alternate_questions": ["What is the process for requesting an official transcript?", "Where do I download my semester gradesheet?"],
+    "keywords": ["transcript", "gradesheet", "academic records", "marks statement"],
+    "source": "CampusIQ Demo Handbook - Academics",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ACD008",
+    "category": "Academics",
+    "question": "What academic mentorship is available to students?",
+    "answer": "Each fictional student is assigned a faculty mentor and offered a documented meeting twice per semester. Students may request additional demo guidance through academics@campusiq.example.",
+    "alternate_questions": ["Does every student receive a faculty mentor?", "How often can I discuss academic progress with a mentor?"],
+    "keywords": ["mentorship", "faculty mentor", "academic guidance", "progress"],
+    "source": "CampusIQ Demo Handbook - Academics",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ACD009",
+    "category": "Academics",
+    "question": "How do I register for courses or use add and drop?",
+    "answer": "Complete fictional course registration on https://lms.campusiq.example. Demo add/drop changes are permitted until the tenth working day of each semester, subject to adviser approval.",
+    "alternate_questions": ["What is the deadline for changing registered courses?", "How can I add or remove a subject after semester registration?"],
+    "keywords": ["course registration", "add drop", "subject change", "adviser approval"],
+    "source": "CampusIQ Demo Handbook - Academics",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "ACD010",
+    "category": "Academics",
+    "question": "Where are course syllabi and recommended textbooks published?",
+    "answer": "Open the relevant fictional course page on https://lms.campusiq.example for the demo syllabus, weekly topics, learning outcomes, and recommended textbooks.",
+    "alternate_questions": ["How can I view the syllabus for my subjects?", "Which books are recommended for a particular course?"],
+    "keywords": ["syllabus", "textbooks", "course content", "learning outcomes"],
+    "source": "CampusIQ Demo Handbook - Academics",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "PLA001",
+    "category": "Placements",
+    "question": "Which companies recruit students through campus placements?",
+    "answer": "Illustrative demo recruiters: Infosys, TCS, Wipro, and Accenture. These names belong only to the 2025–26 illustrative demo placement cycle and do not represent actual institutional recruiting relationships.",
+    "alternate_questions": ["Who hires graduates from this fictional college?", "Which recruiters appear in the demonstration placement list?"],
+    "keywords": ["recruiters", "companies", "campus hiring", "placement list"],
+    "source": "CampusIQ Demo Handbook - Placements",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "PLA002",
+    "category": "Placements",
+    "question": "What are the eligibility requirements for campus placement?",
+    "answer": "Fictional placement registration requires CGPA 6.5 and attendance at 80 percent of preparation sessions. Individual demo recruiters may add role-specific criteria.",
+    "alternate_questions": ["What CGPA is needed to sit for campus recruitment?", "Who can participate in the placement preparation process?"],
+    "keywords": ["placement eligibility", "minimum CGPA", "recruitment", "preparation attendance"],
+    "source": "CampusIQ Demo Handbook - Placements",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "PLA003",
+    "category": "Placements",
+    "question": "How do I register on the Training and Placement portal?",
+    "answer": "Create a fictional profile at https://placements.campusiq.example, verify academic details, upload a resume, and submit the demo registration. Contact placements@campusiq.example for profile correction.",
+    "alternate_questions": ["What are the steps for T&P portal registration?", "How can I upload my resume for campus hiring?"],
+    "keywords": ["T&P portal", "placement registration", "resume", "student profile"],
+    "source": "CampusIQ Demo Handbook - Placements",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "PLA004",
+    "category": "Placements",
+    "question": "Where can students find internship opportunities?",
+    "answer": "The fictional internship board is available at https://placements.campusiq.example for the May–July 2027 window. Filter demo listings by programme, skills, location, and duration.",
+    "alternate_questions": ["How do I apply for a summer internship through college?", "Which portal lists student internship openings?"],
+    "keywords": ["internships", "summer internship", "opportunities", "internship board"],
+    "source": "CampusIQ Demo Handbook - Placements",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "PLA005",
+    "category": "Placements",
+    "question": "What is the off-campus placement NOC process?",
+    "answer": "Submit the fictional off-campus offer and NOC request to placements@campusiq.example. The demo placement office responds within three working days after academic verification.",
+    "alternate_questions": ["Do I need permission for an off-campus job offer?", "How can I obtain a no-objection certificate for outside recruitment?"],
+    "keywords": ["off-campus", "NOC", "outside offer", "permission"],
+    "source": "CampusIQ Demo Handbook - Placements",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "PLA006",
+    "category": "Placements",
+    "question": "How can I contact the placement office?",
+    "answer": "Use the fictional contacts placements@campusiq.example or +91-00000-00003 during Monday–Friday, 09:00–16:00. These demonstration details are not functional institutional contacts.",
+    "alternate_questions": ["What is the Training and Placement helpdesk number?", "When can I email the campus recruitment office?"],
+    "keywords": ["placement office", "contact", "helpdesk", "office hours"],
+    "source": "CampusIQ Demo Handbook - Placements",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "PLA007",
+    "category": "Placements",
+    "question": "What are the average, median, and highest placement CTC figures?",
+    "answer": "For the 2025–26 illustrative demo placement cycle, average CTC is INR 6.2 LPA, median CTC is INR 5.8 LPA, and highest CTC is INR 18.0 LPA. All figures are fictional demonstration statistics.",
+    "alternate_questions": ["What salary statistics are shown in the demo placement report?", "What are the typical and maximum campus packages?"],
+    "keywords": ["average CTC", "median CTC", "highest package", "salary statistics"],
+    "source": "CampusIQ Demo Handbook - Placements",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "PLA008",
+    "category": "Placements",
+    "question": "What aptitude and DSA preparation support is available for placements?",
+    "answer": "The fictional placement portal at https://placements.campusiq.example provides demo aptitude drills, DSA practice tracks, and mock interviews. Eligibility tracking expects attendance at 80 percent of preparation sessions.",
+    "alternate_questions": ["How can I practise coding interviews and aptitude tests?", "Does the college offer mock placement preparation?"],
+    "keywords": ["aptitude", "DSA", "mock interview", "placement preparation"],
+    "source": "CampusIQ Demo Handbook - Placements",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "PLA009",
+    "category": "Placements",
+    "question": "How does the one-student-one-offer placement rule work?",
+    "answer": "A fictional student may hold one on-campus offer. After accepting it, the student leaves subsequent demo placement rounds; exceptional upgrade requests go to placements@campusiq.example.",
+    "alternate_questions": ["Can I accept several campus job offers at once?", "What happens after I accept an on-campus placement?"],
+    "keywords": ["one offer", "offer acceptance", "placement policy", "upgrade"],
+    "source": "CampusIQ Demo Handbook - Placements",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "PLA010",
+    "category": "Placements",
+    "question": "Where can I access official placement reports?",
+    "answer": "The fictional annual placement report dated 31 July 2026 is available at https://placements.campusiq.example. It contains illustrative branch-wise participation and CTC summaries.",
+    "alternate_questions": ["How do I download the annual campus hiring report?", "Where are branch-wise placement statistics published?"],
+    "keywords": ["placement report", "annual statistics", "branch-wise", "download"],
+    "source": "CampusIQ Demo Handbook - Placements",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "SCH001",
+    "category": "Scholarships",
+    "question": "Which institutional and government scholarships are available?",
+    "answer": "The fictional aid catalogue includes Demo Merit Scholarship, Demo Need Grant, and eligible government schemes. Visit https://scholarships.campusiq.example to compare demonstration eligibility rules.",
+    "alternate_questions": ["What types of financial scholarships can students apply for?", "Are both college and government funding schemes supported?"],
+    "keywords": ["scholarship types", "government schemes", "institutional aid", "funding"],
+    "source": "CampusIQ Demo Handbook - Scholarships",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "SCH002",
+    "category": "Scholarships",
+    "question": "What are the scholarship renewal criteria?",
+    "answer": "Fictional renewal requires CGPA 7.5 and 75 percent attendance each academic year. Recipients must also maintain satisfactory demo disciplinary standing.",
+    "alternate_questions": ["How do I keep my scholarship for the next year?", "What grades and attendance are needed to renew financial aid?"],
+    "keywords": ["scholarship renewal", "renewal CGPA", "attendance", "continuing aid"],
+    "source": "CampusIQ Demo Handbook - Scholarships",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "SCH003",
+    "category": "Scholarships",
+    "question": "How do I apply for a scholarship?",
+    "answer": "Submit the fictional application at https://scholarships.campusiq.example by 28 February 2027. Complete the demo form, upload evidence, and retain the acknowledgement number.",
+    "alternate_questions": ["What is the scholarship application procedure?", "Where can I submit a financial aid form?"],
+    "keywords": ["scholarship application", "apply", "aid form", "acknowledgement"],
+    "source": "CampusIQ Demo Handbook - Scholarships",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "SCH004",
+    "category": "Scholarships",
+    "question": "What merit-based tuition waivers are offered?",
+    "answer": "The fictional slabs are 100 percent tuition waiver for a Class 12 score of at least 95 percent, 50 percent tuition waiver for a Class 12 score of 90–94.99 percent, and 25 percent tuition waiver for a Class 12 score of 85–89.99 percent.",
+    "alternate_questions": ["How much tuition waiver can I receive for high marks?", "What are the merit scholarship percentage slabs?"],
+    "keywords": ["merit waiver", "tuition slabs", "Class 12 marks", "percentage waiver"],
+    "source": "CampusIQ Demo Handbook - Scholarships",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "SCH005",
+    "category": "Scholarships",
+    "question": "Who qualifies for need-based financial aid?",
+    "answer": "The fictional need grant considers annual family income up to INR 4,00,000 per year and offers up to 60 percent of tuition after demo document verification.",
+    "alternate_questions": ["What family income limit applies to financial assistance?", "How much need-based support can a student receive?"],
+    "keywords": ["need-based aid", "family income", "financial assistance", "income limit"],
+    "source": "CampusIQ Demo Handbook - Scholarships",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "SCH006",
+    "category": "Scholarships",
+    "question": "Which documents are required for a scholarship application?",
+    "answer": "The fictional scholarship checklist is income certificate, marksheet, bank passbook copy, and government photo ID. Upload legible demo documents with the application.",
+    "alternate_questions": ["What evidence must I upload for financial aid?", "Which income and academic papers support a scholarship form?"],
+    "keywords": ["scholarship documents", "income certificate", "bank passbook", "marksheet"],
+    "source": "CampusIQ Demo Handbook - Scholarships",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "SCH007",
+    "category": "Scholarships",
+    "question": "What is the scholarship application deadline?",
+    "answer": "The fictional scholarship deadline is 28 February 2027. For clarification about a demo submission, contact scholarships@campusiq.example before the closing date.",
+    "alternate_questions": ["When do financial aid applications close?", "What is the last date for submitting scholarship forms?"],
+    "keywords": ["scholarship deadline", "closing date", "financial aid schedule", "last date"],
+    "source": "CampusIQ Demo Handbook - Scholarships",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "SCH008",
+    "category": "Scholarships",
+    "question": "Where can I check scholarship approval and disbursement status?",
+    "answer": "Track fictional approval and payment stages at https://scholarships.campusiq.example. Approved demo awards are disbursed within 15 working days of approval to the verified student account.",
+    "alternate_questions": ["How do I track my scholarship payment?", "When will an approved financial aid award be disbursed?"],
+    "keywords": ["scholarship status", "approval", "disbursement", "payment tracking"],
+    "source": "CampusIQ Demo Handbook - Scholarships",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "SCH009",
+    "category": "Scholarships",
+    "question": "Can a student hold multiple scholarships simultaneously?",
+    "answer": "The demo policy permits one institutional tuition scholarship at a time. Government aid combinations require fictional review; declare all awards to scholarships@campusiq.example.",
+    "alternate_questions": ["Is it possible to combine two tuition scholarships?", "What are the rules for holding institutional and government aid together?"],
+    "keywords": ["multiple scholarships", "combine aid", "award rules", "institutional policy"],
+    "source": "CampusIQ Demo Handbook - Scholarships",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "SCH010",
+    "category": "Scholarships",
+    "question": "How can I contact the scholarship office?",
+    "answer": "Use fictional contacts scholarships@campusiq.example or +91-00000-00004 during Monday–Friday, 09:00–16:00. These are deliberately nonfunctional demonstration details.",
+    "alternate_questions": ["What is the financial aid office email and phone number?", "When is the scholarship helpdesk open?"],
+    "keywords": ["scholarship office", "financial aid contact", "helpdesk", "office hours"],
+    "source": "CampusIQ Demo Handbook - Scholarships",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "EXM001",
+    "category": "Examinations",
+    "question": "When are the mid-semester and end-semester examinations scheduled?",
+    "answer": "The fictional mid-semester window is 8–12 March 2027 and the end-semester window is 10–20 May 2027. Course-specific demo timings appear in the examination timetable.",
+    "alternate_questions": ["What dates cover the midterm and final examinations?", "When does the semester examination period begin?"],
+    "keywords": ["mid-semester", "end-semester", "exam schedule", "examination dates"],
+    "source": "CampusIQ Demo Handbook - Examinations",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "EXM002",
+    "category": "Examinations",
+    "question": "Where can I view the examination timetable and seating plan?",
+    "answer": "The fictional timetable and room-wise seating plan will be posted at https://examinations.campusiq.example on 15 February 2027. Check the demo course code and roll-number allocation.",
+    "alternate_questions": ["How do I find my exam room and seat number?", "When is the detailed examination timetable released?"],
+    "keywords": ["exam timetable", "seating plan", "exam room", "seat number"],
+    "source": "CampusIQ Demo Handbook - Examinations",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "EXM003",
+    "category": "Examinations",
+    "question": "How do I complete examination registration?",
+    "answer": "Register for fictional examinations at https://examinations.campusiq.example by 28 February 2027. Verify demo course selections and save the registration receipt.",
+    "alternate_questions": ["What is the process to enrol for semester exams?", "When must I submit my examination course registration?"],
+    "keywords": ["examination registration", "exam enrolment", "course selection", "registration receipt"],
+    "source": "CampusIQ Demo Handbook - Examinations",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "EXM004",
+    "category": "Examinations",
+    "question": "How do I download my examination hall ticket?",
+    "answer": "Fictional hall tickets will be available from 1 May 2027 at https://examinations.campusiq.example. Download the demo admit card and verify your name, courses, and photograph.",
+    "alternate_questions": ["When is the exam admit card released?", "Where can I get my hall ticket for final examinations?"],
+    "keywords": ["hall ticket", "admit card", "download", "exam entry"],
+    "source": "CampusIQ Demo Handbook - Examinations",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "EXM005",
+    "category": "Examinations",
+    "question": "What should I do if I miss an examination?",
+    "answer": "Report a fictional absence to examinations@campusiq.example within two working days with supporting evidence. The demo examination committee decides whether a make-up opportunity is permitted.",
+    "alternate_questions": ["What happens after missing a semester exam?", "How do I report an illness on an examination day?"],
+    "keywords": ["missed examination", "absence", "make-up exam", "medical evidence"],
+    "source": "CampusIQ Demo Handbook - Examinations",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "EXM006",
+    "category": "Examinations",
+    "question": "How do I request revaluation or view my answer script?",
+    "answer": "Apply at https://examinations.campusiq.example within seven days after results. The fictional revaluation charge is INR 500 per course, and the demo portal provides the answer-script viewing appointment.",
+    "alternate_questions": ["What is the answer-script rechecking procedure?", "Can I inspect my evaluated examination paper?"],
+    "keywords": ["revaluation", "answer script", "rechecking", "script viewing"],
+    "source": "CampusIQ Demo Handbook - Examinations",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "EXM007",
+    "category": "Examinations",
+    "question": "When will semester examination results be declared?",
+    "answer": "The fictional result declaration date is 5 June 2027. Sign in to https://examinations.campusiq.example to view the demo grade report.",
+    "alternate_questions": ["On what date are exam results published?", "Where can I check my semester grades?"],
+    "keywords": ["result declaration", "semester results", "grades", "result date"],
+    "source": "CampusIQ Demo Handbook - Examinations",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "EXM008",
+    "category": "Examinations",
+    "question": "How do supplementary examinations work?",
+    "answer": "The fictional supplementary examination window is 10–15 July 2027. Eligible demo students must register through https://examinations.campusiq.example before appearing.",
+    "alternate_questions": ["When can I take a backlog examination?", "What is the registration process for a supplementary paper?"],
+    "keywords": ["supplementary examination", "backlog", "reappear", "supplementary registration"],
+    "source": "CampusIQ Demo Handbook - Examinations",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "EXM009",
+    "category": "Examinations",
+    "question": "How do I report a discrepancy in my grades?",
+    "answer": "Notify examinations@campusiq.example within three working days of result publication with the fictional course code and evidence. This demo route covers totalling or transcription errors, not revaluation.",
+    "alternate_questions": ["What should I do if my marksheet shows the wrong grade?", "How can I correct a marks transcription error?"],
+    "keywords": ["grade discrepancy", "wrong marks", "transcription error", "correction"],
+    "source": "CampusIQ Demo Handbook - Examinations",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "EXM010",
+    "category": "Examinations",
+    "question": "What items and rules apply inside the examination hall?",
+    "answer": "Bring student ID, hall ticket, and non-programmable calculator. The fictional rules prohibit phones, smartwatches, notes, and communication with other candidates.",
+    "alternate_questions": ["What may I carry into an exam?", "Which devices are prohibited in the examination room?"],
+    "keywords": ["exam hall rules", "permitted items", "prohibited devices", "student ID"],
+    "source": "CampusIQ Demo Handbook - Examinations",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "FAC001",
+    "category": "Campus Facilities",
+    "question": "How do I apply for hostel accommodation?",
+    "answer": "Submit a fictional hostel application by 30 June 2027 to hostel@campusiq.example. Demo accommodation costs INR 72,000 per academic year, with entry hours 05:00–22:30.",
+    "alternate_questions": ["What are the hostel charges and application steps?", "How can I request a room in campus housing?"],
+    "keywords": ["hostel", "accommodation", "campus housing", "hostel fee"],
+    "source": "CampusIQ Demo Handbook - Campus Facilities",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "FAC002",
+    "category": "Campus Facilities",
+    "question": "How does library membership and book borrowing work?",
+    "answer": "Activate fictional membership with a student ID at the library desk. Demo members may borrow four books for 14 days with one renewal; contact library@campusiq.example for account help.",
+    "alternate_questions": ["How many books can I issue from the library?", "What is the borrowing duration and renewal policy?"],
+    "keywords": ["library membership", "borrowing", "book limit", "renewal"],
+    "source": "CampusIQ Demo Handbook - Campus Facilities",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "FAC003",
+    "category": "Campus Facilities",
+    "question": "What are the library opening hours?",
+    "answer": "The fictional library is open Monday–Saturday, 08:00–20:00. Holiday changes appear at the demo entrance and may be confirmed through library@campusiq.example.",
+    "alternate_questions": ["When does the college library open and close?", "Is the library available on Saturdays?"],
+    "keywords": ["library hours", "opening time", "closing time", "Saturday"],
+    "source": "CampusIQ Demo Handbook - Campus Facilities",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "FAC004",
+    "category": "Campus Facilities",
+    "question": "How do I connect to campus Wi-Fi or contact IT support?",
+    "answer": "Select the fictional network CampusIQ-Demo-WiFi and authenticate with demo college credentials. The IT helpdesk is available at it.helpdesk@campusiq.example during Monday–Saturday, 09:00–18:00.",
+    "alternate_questions": ["What should I do when campus internet does not work?", "Where can I get help with my Wi-Fi login?"],
+    "keywords": ["Wi-Fi", "internet", "IT helpdesk", "network login"],
+    "source": "CampusIQ Demo Handbook - Campus Facilities",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "FAC005",
+    "category": "Campus Facilities",
+    "question": "What sports facilities and gym access are available?",
+    "answer": "Fictional facilities include a gym, indoor court, and outdoor ground during 06:00–20:00. Students can request demo equipment or practice schedules through facilities@campusiq.example.",
+    "alternate_questions": ["When can students use the gym and sports grounds?", "How do I access indoor and outdoor sports amenities?"],
+    "keywords": ["sports", "gym", "indoor court", "outdoor ground"],
+    "source": "CampusIQ Demo Handbook - Campus Facilities",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "FAC006",
+    "category": "Campus Facilities",
+    "question": "What medical facilities are available on campus?",
+    "answer": "The fictional campus clinic provides first aid and basic consultation 24 x 7. For a demo medical emergency, call +91-00000-00006; this number is intentionally nonfunctional.",
+    "alternate_questions": ["Is there a campus clinic for urgent medical help?", "How can students reach medical support at night?"],
+    "keywords": ["medical", "clinic", "first aid", "emergency"],
+    "source": "CampusIQ Demo Handbook - Campus Facilities",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "FAC007",
+    "category": "Campus Facilities",
+    "question": "What are the mess and cafeteria timings and charges?",
+    "answer": "Fictional mess service runs 07:00–09:30, 12:00–14:00, and 19:00–21:00. The demo meal plan costs INR 3,500 per month; the cafeteria also sells snacks separately.",
+    "alternate_questions": ["When are meals served in the student mess?", "How much does the monthly cafeteria meal plan cost?"],
+    "keywords": ["mess", "cafeteria", "meal timings", "meal plan"],
+    "source": "CampusIQ Demo Handbook - Campus Facilities",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "FAC008",
+    "category": "Campus Facilities",
+    "question": "Which college transportation routes are available?",
+    "answer": "The fictional bus service covers Demo North, Demo Central, and Demo East routes. A demo transport pass costs INR 1,800 per month; route requests go to facilities@campusiq.example.",
+    "alternate_questions": ["How can I obtain a college bus pass?", "What areas does campus transport serve?"],
+    "keywords": ["transportation", "bus routes", "bus pass", "commute"],
+    "source": "CampusIQ Demo Handbook - Campus Facilities",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "FAC009",
+    "category": "Campus Facilities",
+    "question": "When can students use the computer laboratories?",
+    "answer": "The fictional campus has 12 computer laboratories open Monday–Friday, 09:00–17:00. Contact it.helpdesk@campusiq.example for demo software or account support.",
+    "alternate_questions": ["What are the computer lab opening hours?", "How many computing labs can students access?"],
+    "keywords": ["computer laboratories", "lab hours", "computing access", "software support"],
+    "source": "CampusIQ Demo Handbook - Campus Facilities",
+    "updated_at": "2026-12-01"
+  },
+  {
+    "id": "FAC010",
+    "category": "Campus Facilities",
+    "question": "How do I report a maintenance complaint?",
+    "answer": "File a fictional repair ticket at https://facilities.campusiq.example. The demo team aims to respond within two working days; contact facilities@campusiq.example or +91-00000-00007 for status.",
+    "alternate_questions": ["Where can I report a broken fan or damaged furniture?", "How is a campus repair request tracked?"],
+    "keywords": ["maintenance", "repair complaint", "service ticket", "facilities"],
+    "source": "CampusIQ Demo Handbook - Campus Facilities",
+    "updated_at": "2026-12-01"
+  }
+]

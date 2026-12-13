@@ -1,0 +1,11 @@
+# Runtime dependencies (Python 3.12, CPU execution)
+numpy==2.2.6
+pandas==2.2.3
+nltk==3.9.1
+RapidFuzz==3.14.6
+sentence-transformers==3.4.1
+torch==2.6.0
+scikit-learn==1.6.1
+PyYAML==6.0.2
+streamlit==1.41.1
+matplotlib==3.10.0

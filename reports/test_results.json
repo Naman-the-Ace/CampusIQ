@@ -1,0 +1,23 @@
+{
+  "source": "reports\\pytest_results.xml",
+  "generated_from": "reports/pytest_results.xml",
+  "total": 117,
+  "passed": 117,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "duration_seconds": 145.398,
+  "by_class": {
+    "tests.test_confidence": 10,
+    "tests.test_data_integrity": 8,
+    "tests.test_data_validator": 14,
+    "tests.test_evaluation": 4,
+    "tests.test_integration": 3,
+    "tests.test_kb_loader": 7,
+    "tests.test_preprocessor": 15,
+    "tests.test_retriever": 11,
+    "tests.test_typo_corrector": 38,
+    "tests.test_ui": 7
+  },
+  "failed_tests": []
+}

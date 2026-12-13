@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "frozen_at_utc": "2026-12-10T04:42:53.922296+00:00",
+  "hash_algorithm": "SHA-256",
+  "sha256": {
+    "knowledge_base.json": "7c9bae3da9f02279c742d7e6b23563b94566da158b15b9e45c592a0f69ef0c5f",
+    "dev_queries.csv": "726f833edbb7c50021e104727d1ce41dcf316b33fe29a7daf7050238115534af",
+    "test_queries.csv": "97997faa8019d7f6068283023e877bf45690471146c0bec9e16d4c87e5523a8a",
+    "oos_exemplars.json": "2078576272383a1e638a07cb9aa95607ece4a422e82d2591a4ada13fcaf02299"
+  },
+  "knowledge_base_self_consistency": {
+    "status": "passed",
+    "formulations": 180,
+    "rank_one_passed": 180
+  },
+  "revision": null
+}

@@ -1,0 +1,4 @@
+query_id,split,jaccard,nearest_faq_id
+DEV-T06,dev,0.7142857142857143,FAC003
+TEST-T04,test,0.75,SCH003
+TEST-A02,test,0.8333333333333334,EXM003

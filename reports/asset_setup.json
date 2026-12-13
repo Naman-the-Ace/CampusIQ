@@ -1,0 +1,53 @@
+{
+  "timestamp_utc": "2026-12-10T02:34:50.334276+00:00",
+  "status": "passed",
+  "python": "3.12.4 (tags/v3.12.4:8e8a4ba, Jun  6 2024, 19:30:16) [MSC v.1940 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "nltk_data_path": ".nltk_data",
+  "nltk_resources": {
+    "stopwords": {
+      "verified": true,
+      "cache_reused": true
+    },
+    "words": {
+      "verified": true,
+      "cache_reused": true
+    },
+    "wordnet": {
+      "verified": true,
+      "cache_reused": true
+    },
+    "omw-1.4": {
+      "verified": true,
+      "cache_reused": true
+    }
+  },
+  "model": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "local_path": "models\\all-MiniLM-L6-v2",
+    "cache_reused": true,
+    "device": "cpu",
+    "embedding_dimension": 384,
+    "embedding_finite": true,
+    "embedding_norm": 1.0,
+    "torch_version": "2.6.0+cpu",
+    "sentence_transformers_version": "3.4.1"
+  },
+  "required_typo_dictionary_check": {
+    "admision": {
+      "in_english_words": false
+    },
+    "scholership": {
+      "in_english_words": false
+    },
+    "hostle": {
+      "in_english_words": false
+    },
+    "applly": {
+      "in_english_words": false
+    },
+    "placemnt": {
+      "in_english_words": false
+    }
+  }
+}

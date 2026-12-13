@@ -1,0 +1,78 @@
+{
+  "scanned_at_utc": "2026-12-10T20:28:32Z",
+  "files_scanned": 104,
+  "rules": [
+    {
+      "rule": "private_key_header",
+      "severity": "critical"
+    },
+    {
+      "rule": "aws_access_key",
+      "severity": "critical"
+    },
+    {
+      "rule": "github_token",
+      "severity": "critical"
+    },
+    {
+      "rule": "openai_style_key",
+      "severity": "critical"
+    },
+    {
+      "rule": "huggingface_token",
+      "severity": "critical"
+    },
+    {
+      "rule": "slack_token",
+      "severity": "critical"
+    },
+    {
+      "rule": "bearer_credential",
+      "severity": "critical"
+    },
+    {
+      "rule": "generic_credential_assignment",
+      "severity": "critical"
+    },
+    {
+      "rule": "credential_file_name",
+      "severity": "critical"
+    },
+    {
+      "rule": "machine_absolute_path",
+      "severity": "warning"
+    }
+  ],
+  "findings": [],
+  "finding_count": 0,
+  "critical_finding_count": 0,
+  "passed": true,
+  "excluded_categories": {
+    ".venv": "local virtual environment",
+    "models": "downloaded model weights (installed by setup_assets.py)",
+    ".nltk_data": "downloaded NLTK corpora (installed by setup_assets.py)",
+    ".git": "version-control metadata",
+    "__pycache__": "bytecode cache",
+    ".pytest_cache": "pytest cache",
+    ".mypy_cache": "mypy cache",
+    ".ruff_cache": "ruff cache",
+    ".streamlit": "streamlit runtime state",
+    "DECISIONS.md": "contains a machine-specific absolute path (D002); decisions are summarized in reports/rubric_checklist.md",
+    "PROGRESS.md": "internal execution log, not a submission deliverable",
+    "reports/technical_report.html": "temporary PDF intermediate",
+    "reports/technical_report.css": "temporary PDF intermediate",
+    "reports/screenshots/streamlit_server_8765.log": "debug log",
+    "reports/screenshots/streamlit_server_8766.log": "debug log",
+    "campusiq_submission.zip": "the archive itself",
+    "campusiq_submission.zip.sha256": "external checksum of the archive",
+    ".env": "prohibited extension",
+    ".key": "prohibited extension",
+    ".log": "prohibited extension",
+    ".pem": "prohibited extension",
+    ".pyc": "prohibited extension",
+    ".pyo": "prohibited extension",
+    ".tmp": "prohibited extension",
+    ".zip": "prohibited extension"
+  },
+  "note": "Findings record file path and rule category only; no secret values are stored."
+}

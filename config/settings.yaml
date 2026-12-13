@@ -1,0 +1,70 @@
+paths:
+  knowledge_base: data/knowledge_base.json
+  demo_policy: data/demo_policy.json
+  dev_queries: data/dev_queries.csv
+  test_queries: data/test_queries.csv
+  oos_exemplars: data/oos_exemplars.json
+  manifest: data/dataset_manifest.json
+  model: models/all-MiniLM-L6-v2
+  nltk_data: .nltk_data
+  reports: reports
+model:
+  name: sentence-transformers/all-MiniLM-L6-v2
+  embedding_dimension: 384
+  device: cpu
+  batch_size: 32
+preprocessing:
+  max_query_length: 300
+  lemmatize: true
+  generic_intent_words:
+  - need
+  - want
+  - get
+  - know
+  - tell
+  - give
+  - help
+  - please
+  - process
+  - information
+  - details
+retrieval:
+  default_mode: hybrid
+  top_k: 3
+  semantic_weight: 0.75
+  word_weight: 0.15
+  character_weight: 0.1
+  word_max_features: 10000
+  character_max_features: 10000
+confidence:
+  reject_threshold: 0.34
+  answer_threshold: 0.58
+  minimum_score_margin: 0.04
+  ambiguity:
+    max_content_tokens: 2
+    category_score_dispersion: 0.08
+    minimum_competing_categories: 2
+  oos_guard:
+    enabled: true
+    minimum_similarity: 0.45
+    minimum_score_gap: -0.05
+  calibration:
+    mode: hybrid
+    calibrated_at_utc: '2026-12-10T05:00:45.316069+00:00'
+    development_sha256: 726f833edbb7c50021e104727d1ce41dcf316b33fe29a7daf7050238115534af
+    weights_fixed:
+      semantic: 0.75
+      word: 0.15
+      character: 0.1
+    margin_fixed: 0.04
+    selection_priority:
+    - minimize OOS false acceptance
+    - minimize ambiguous false-answer rate
+    - maximize correct answer rate
+    - prefer stable plateau
+    oos_guard_enabled_after_ablation: true
+evaluation:
+  wilson_confidence: 0.95
+  borderline_threshold_distance: 0.05
+  latency_repetitions: 30
+  latency_warmup: 5

@@ -1,0 +1,216 @@
+{
+  "status": "passed",
+  "counts": {
+    "knowledge_base": 60,
+    "dev": 48,
+    "test": 60,
+    "oos_exemplars": 40
+  },
+  "query_type_counts": {
+    "dev": {
+      "direct": 8,
+      "paraphrase": 8,
+      "typo": 8,
+      "ambiguous": 12,
+      "out_of_scope": 12
+    },
+    "test": {
+      "direct": 12,
+      "paraphrase": 12,
+      "typo": 12,
+      "ambiguous": 12,
+      "out_of_scope": 12
+    }
+  },
+  "test_answerable_categories": {
+    "Admissions": 6,
+    "Campus Facilities": 6,
+    "Academics": 6,
+    "Placements": 6,
+    "Scholarships": 6,
+    "Examinations": 6
+  },
+  "dev_test_overlap_count": 0,
+  "oos_evaluation_overlap_count": 0,
+  "typo_checks": [
+    {
+      "query_id": "DEV-T01",
+      "typo": "appliction",
+      "target": "application",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "DEV-T02",
+      "typo": "semseter",
+      "target": "semester",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "DEV-T03",
+      "typo": "pacakge",
+      "target": "package",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "DEV-T04",
+      "typo": "scolarships",
+      "target": "scholarships",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "DEV-T05",
+      "typo": "timtable",
+      "target": "timetable",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "DEV-T06",
+      "typo": "opeing",
+      "target": "opening",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "DEV-T07",
+      "typo": "maintainance",
+      "target": "maintenance",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "DEV-T08",
+      "typo": "ofice",
+      "target": "office",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T01",
+      "typo": "admision",
+      "target": "admission",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T02",
+      "typo": "attendence",
+      "target": "attendance",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T03",
+      "typo": "placemnt",
+      "target": "placement",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T04",
+      "typo": "scholership",
+      "target": "scholarship",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T05",
+      "typo": "revalutation",
+      "target": "revaluation",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T06",
+      "typo": "hostle",
+      "target": "hostel",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T07",
+      "typo": "applly",
+      "target": "apply",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T08",
+      "typo": "transcipt",
+      "target": "transcript",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T09",
+      "typo": "intership",
+      "target": "internship",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T10",
+      "typo": "scolarship",
+      "target": "scholarship",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T11",
+      "typo": "exmination",
+      "target": "examination",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T11",
+      "typo": "schedul",
+      "target": "schedule",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    },
+    {
+      "query_id": "TEST-T12",
+      "typo": "libary",
+      "target": "library",
+      "in_nltk_words": false,
+      "in_wordnet": false,
+      "source_present_in_query": true
+    }
+  ],
+  "overlap_warning_count": 3,
+  "warnings": [
+    "3 query/formulation pairs have token-Jaccard >= 0.70; inspect warnings, do not auto-reject"
+  ],
+  "errors": [],
+  "hashes": {
+    "knowledge_base.json": "7c9bae3da9f02279c742d7e6b23563b94566da158b15b9e45c592a0f69ef0c5f",
+    "dev_queries.csv": "726f833edbb7c50021e104727d1ce41dcf316b33fe29a7daf7050238115534af",
+    "test_queries.csv": "97997faa8019d7f6068283023e877bf45690471146c0bec9e16d4c87e5523a8a",
+    "oos_exemplars.json": "2078576272383a1e638a07cb9aa95607ece4a422e82d2591a4ada13fcaf02299"
+  }
+}

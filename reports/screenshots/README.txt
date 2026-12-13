@@ -1,0 +1,1 @@
+These are genuine Playwright captures of the running CampusIQ Streamlit application. The live addition used an isolated temporary KB copy; the evaluated KB was not modified. The demo video must still be recorded manually by the user.
