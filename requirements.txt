@@ -1,4 +1,6 @@
 # Runtime dependencies (Python 3.12, CPU execution)
+# Linux deploys must resolve CPU-only Torch wheels from the PyTorch CPU index.
+--extra-index-url https://download.pytorch.org/whl/cpu
 numpy==2.2.6
 pandas==2.2.3
 nltk==3.9.1
