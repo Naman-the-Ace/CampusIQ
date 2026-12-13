@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main, deploy/streamlit-cloud]
+  pull_request:
+    branches: [main, deploy/streamlit-cloud]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -m pip install -r requirements-dev.txt
+      - name: Compile
+        run: python -m compileall -q src app.py scripts
+      - name: Verify frozen hashes and KB
+        run: |
+          python scripts/freeze_datasets.py --verify-only
+          python scripts/import_faqs.py --validate-only
+      - name: Full tests with runtime assets
+        if: github.ref == 'refs/heads/deploy/streamlit-cloud'
+        env:
+          HF_HUB_OFFLINE: "1"
+          TRANSFORMERS_OFFLINE: "1"
+          NLTK_DATA: .nltk_data
+        run: python -m pytest -q --junitxml=reports/pytest_results.xml

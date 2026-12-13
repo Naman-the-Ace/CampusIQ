@@ -154,7 +154,7 @@ Knowledge-base validation and import:
 
 ```powershell
 .\.venv\Scripts\python.exe scripts\import_faqs.py --validate-only
-.\.venv\Scripts\python.exe scripts\import_faqs.py data\faq_import_template.csv --dry-run
+.\.venv\Scripts\python.exe scripts\import_faqs.py --input data\faq_import_template.csv --validate-only
 ```
 
 Tests:
@@ -239,6 +239,50 @@ Measured final limitations remain visible rather than tuned away: ambiguous clar
 - Package: `python scripts/package_submission.py`
 
 Development calibration used `data/dev_queries.csv` only (`reports/calibration_summary.json`); the frozen final test was executed once and not used for threshold selection.
+
+## Demo video and screenshots
+
+- Demo video: [reports/demo_video.mp4](reports/demo_video.mp4) — follow `reports/demo_script.md` for the exact 3–5 minute flow (direct, typo, paraphrase, ambiguous, OOS, live KB addition, dashboard).
+- Real Streamlit/Chrome captures: `reports/screenshots/` with hashes in `reports/screenshots/capture_manifest.json`.
+
+![Main interface](reports/screenshots/01_main_interface.png)
+![High-confidence answer](reports/screenshots/02_high_confidence_answer.png)
+![Typo correction](reports/screenshots/03_typo_correction.png)
+![Ambiguous clarification](reports/screenshots/04_ambiguous_clarification.png)
+![Unsupported query fallback](reports/screenshots/05_unsupported_query_fallback.png)
+![Live KB addition](reports/screenshots/06_live_kb_addition.png)
+![New FAQ retrieval](reports/screenshots/06b_new_faq_retrieval.png)
+![Evaluation dashboard](reports/screenshots/07_evaluation_dashboard.png)
+
+## GitHub and releases
+
+- Repository: https://github.com/Naman-the-Ace/CampusIQ
+- `main` contains the verified source, documentation, reports, tests evidence, screenshots, PDF, and demo video. Runtime assets (`models/`, `.nltk_data/`) are intentionally not on `main`; run `scripts/setup_assets.py` locally.
+- `deploy/streamlit-cloud` contains the zero-cost Streamlit Community Cloud deployment: Git LFS runtime assets, CPU Torch extra index, and `.streamlit/config.toml`.
+- The frozen verified submission archive is published as release asset `campusiq_submission.zip` with `campusiq_submission.zip.sha256` at tag `v1.0.0`; do not rebuild it after evaluation. Later README/code improvements are normal commits and do not mutate that ZIP.
+- Update cadence: after any change run compile + pytest + `scripts/build_report.py` + `scripts/package_submission.py` audit locally, commit with a conventional message, push, tag releases, and let CI enforce checks.
+
+## Deployment: Streamlit Community Cloud (zero cost)
+
+Streamlit Community Cloud copies the whole repository and runs `streamlit run` from the repo root. It installs Python deps from `requirements.txt` and system deps from `packages.txt`; it does **not** run `scripts/setup_assets.py`. Therefore use branch **`deploy/streamlit-cloud`**, where the required `models/all-MiniLM-L6-v2` and `.nltk_data` assets are committed through Git LFS (Community Cloud supports Git LFS), and `requirements.txt` adds `--extra-index-url https://download.pytorch.org/whl/cpu` so Linux resolves CPU Torch (`torch 2.6.0+cpu` is available there).
+
+Deploy steps:
+
+1. In Streamlit Community Cloud, choose **Create app** → repository `Naman-the-Ace/CampusIQ`, branch `deploy/streamlit-cloud`, main file `app.py`, Python 3.12 if offered.
+2. No secrets are required. The app sets `HF_HUB_OFFLINE=1`, `TRANSFORMERS_OFFLINE=1`, and `NLTK_DATA=.nltk_data` at startup and loads only local files.
+3. Expected cold start is tens of seconds on first load because the model and indexes are built once and cached with `st.cache_resource`; subsequent queries are tens of milliseconds on CPU.
+4. Known Community Cloud limits: Debian Linux, forward-slash paths, repo root is the working directory, US hosting, update rate limits, and free-tier resource limits. If the app hits resource limits, reboot it and keep `st.cache_resource`; do not add downloads at runtime.
+
+If Community Cloud cannot clone LFS assets, reject the build, or exceed free resource limits, stop and report that limitation; do not move to paid hosting.
+
+## Troubleshooting
+
+- `Local embedding model is missing`: run `python scripts/setup_assets.py` once; never rely on runtime downloads.
+- NLTK `LookupError`: ensure `NLTK_DATA` points to `.nltk_data` or run `setup_assets.py`.
+- Windows paths: use forward slashes in deployed code; locally `.
+ltk_data` paths are fine.
+- KB changed: the dashboard warns when current KB SHA-256 differs from the evaluated hash; results always refer to the frozen evaluated KB.
+- Similarity scores are not probabilities; ANSWER requires all gates to pass.
 
 ## AI disclosure
 
